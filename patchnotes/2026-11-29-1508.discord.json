@@ -1,0 +1,366 @@
+{
+  "patchFile": "patchnotes/2026-11-29-1508.md",
+  "profileUpdatedAt": "2026-11-29T15:08:55.412644Z",
+  "totalMods": 76,
+  "counts": {
+    "new": 0,
+    "removed": 0,
+    "updated": 13
+  },
+  "summary": [
+    "🌿 **FarLands** and **SteadyFrame** get smoother, less flickery far grass, a new in-game settings window (F4) and a fix for the grass vanishing on Valheim 1.0.30.",
+    "⛏️ **MyDirtyHoe** adds Earthen Walls, moats, terraces, river fish and bank plants, plus Snow painting.",
+    "🌧️ **WeatherOverhaul** adds new rain, wet surfaces, lamp glow and light shafts.",
+    "🔥 **Warmth** adds the Staff of Embers and a config file, and **TreesReborn** can turn off Ygga tree spawning."
+  ],
+  "cards": [
+    {
+      "name": "Ivvty-FarLands",
+      "title": "FarLands",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/FarLands",
+      "icon": "https://cdn.hexium.gg/upload/2797/icon.png?19212",
+      "emoji": "🌄",
+      "steps": [
+        {
+          "label": "1.4.1 → 1.5.0",
+          "bullets": [
+            "Adds macOS support (untested).",
+            "Far grass ripples and flickers less, with new options for far grass shading, texture coverage and thinning.",
+            "The grass FarLands draws now casts sun shadows when used with ValheimVisuals."
+          ]
+        },
+        {
+          "label": "1.5.0 → 1.5.1",
+          "bullets": [
+            "Far grass is lit like the ground under it, so hills look less flat.",
+            "Far trees, rocks and buildings draw faster, with less stutter after portal trips."
+          ]
+        },
+        {
+          "label": "1.5.1 → 1.5.2",
+          "bullets": [
+            "Fixes the grass disappearing every frame on Valheim 1.0.30."
+          ]
+        },
+        {
+          "label": "1.5.2 → 1.6.0",
+          "bullets": [
+            "Adds an in-game settings window (F4) with search, undo and shareable presets.",
+            "Far trees follow Seasons' autumn colours with a newer Seasons.",
+            "Grass draw distance now defaults to 100 m and beacon distance to 650 m."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MagicMike-MyDirtyHoe",
+      "title": "MyDirtyHoe",
+      "change": "updated",
+      "author": "MagicMike",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe",
+      "icon": "https://cdn.hexium.gg/upload/2932/icon.png?19344",
+      "emoji": "⛏️",
+      "steps": [
+        {
+          "label": "2.3.8 → 2.3.9",
+          "bullets": [
+            "New Paint Snow piece, also available for ramp and road paint in the Mountain and Deep North."
+          ]
+        },
+        {
+          "label": "2.3.9 → 2.4.0",
+          "bullets": [
+            "Readme and links updated."
+          ]
+        },
+        {
+          "label": "2.4.0 → 2.4.1",
+          "bullets": [
+            "Nexus links removed."
+          ]
+        },
+        {
+          "label": "2.4.1 → 2.4.2",
+          "bullets": [
+            "New Earthen Wall piece to raise walls of earth along a path or around your base, plus ring roads.",
+            "New experimental Moat piece, terrace piece and a height lock key for levelling.",
+            "Rivers and moats now hold local fish and grow reeds, ferns and water lilies. Everyone in multiplayer needs this version."
+          ]
+        },
+        {
+          "label": "2.4.2 → 2.4.3",
+          "bullets": [
+            "Fixes rivers and moats vanishing from above after the camera went under water with VikingsDoSwim."
+          ]
+        },
+        {
+          "label": "2.4.3 → 2.4.4",
+          "bullets": [
+            "Updated for Valheim 1.0.30."
+          ]
+        },
+        {
+          "label": "2.4.4 → 2.4.5",
+          "bullets": [
+            "Font fix for Valheim 1.0.30."
+          ]
+        },
+        {
+          "label": "2.4.5 → 2.4.6",
+          "bullets": [
+            "Fixes Paint Snow laying paving instead of snow in the Deep North.",
+            "New settings for painted snow depth and whether snow regrows in the Deep North."
+          ]
+        },
+        {
+          "label": "2.4.6 → 2.4.7",
+          "bullets": [
+            "Fixes the mod partly failing to load on Valheim versions before the Deep North."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OdinPlus-OdinsFoodBarrels",
+      "title": "OdinsFoodBarrels",
+      "change": "updated",
+      "author": "OdinPlus",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-OdinsFoodBarrels-1.4.2.png",
+      "emoji": "🛢️",
+      "steps": [
+        {
+          "label": "1.4.1 → 1.4.2",
+          "bullets": [
+            "The Barley Flour Barrel is now a sack, and the Thistle texture is fixed."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "potto007-OttoFuel",
+      "title": "OttoFuel",
+      "change": "updated",
+      "author": "potto007",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/potto007/OttoFuel/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/potto007-OttoFuel-1.7.4.png",
+      "emoji": "⛽",
+      "steps": [
+        {
+          "label": "1.7.3 → 1.7.4",
+          "bullets": [
+            "Rebuilt for Valheim 1.0.31, with no other changes."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JereKuusela-Server_devcommands",
+      "title": "Server devcommands",
+      "change": "updated",
+      "author": "JereKuusela",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Server_devcommands-1.117.0.png",
+      "emoji": "⌨️",
+      "steps": [
+        {
+          "label": "1.116.0 → 1.117.0",
+          "bullets": [
+            "Fixed for the latest Valheim update."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vapok-ShieldMeBruh",
+      "title": "ShieldMeBruh",
+      "change": "updated",
+      "author": "Vapok",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/Vapok-ShieldMeBruh-2.1.7.png",
+      "emoji": "🛡️",
+      "steps": [
+        {
+          "label": "2.1.5 → 2.1.7",
+          "bullets": [
+            "Updated for Valheim 1.0.30."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-SteadyFrame",
+      "title": "SteadyFrame",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/SteadyFrame",
+      "icon": "https://cdn.hexium.gg/upload/1811/icon.png?19213",
+      "emoji": "🖼️",
+      "steps": [
+        {
+          "label": "1.3.1 → 1.3.2",
+          "bullets": [
+            "Adds macOS support (untested).",
+            "Far grass flickers less, and world saves pause the game far less.",
+            "Fixes dungeons loading twice with smacked HORIZONS."
+          ]
+        },
+        {
+          "label": "1.3.2 → 1.3.3",
+          "bullets": [
+            "Far grass is lit like the ground under it, so hills look less flat.",
+            "Fixes far grass shading with FarLands and cuts its per-frame cost."
+          ]
+        },
+        {
+          "label": "1.3.3 → 1.3.4",
+          "bullets": [
+            "Fixes the grass disappearing every frame on Valheim 1.0.30.",
+            "Removes two housekeeping tweaks the game now does itself."
+          ]
+        },
+        {
+          "label": "1.3.4 → 1.3.5",
+          "bullets": [
+            "Adds an in-game settings window (F4) with search, undo and shareable presets.",
+            "GPU grass stays out from under Seasons' protective domes with a newer Seasons."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OdinPlus-TeleportCarts",
+      "title": "TeleportCarts",
+      "change": "updated",
+      "author": "OdinPlus",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-TeleportCarts-0.2.7.png",
+      "emoji": "🛒",
+      "steps": [
+        {
+          "label": "0.2.4 → 0.2.5",
+          "bullets": [
+            "Cleared or edited hotkeys and settings no longer reset on restart.",
+            "Server admins can edit server rules in an in-game YAML editor, and other players can view them."
+          ]
+        },
+        {
+          "label": "0.2.5 → 0.2.6",
+          "bullets": [
+            "The in-game YAML editor is easier to read, with adjustable text size and opacity, line numbers and a movable, resizable window."
+          ]
+        },
+        {
+          "label": "0.2.6 → 0.2.7",
+          "bullets": [
+            "The YAML editor now matches your Configuration Manager's look, with a Theme button to switch back.",
+            "Fixes the editor showing section titles instead of your YAML on Linux."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TastyChickenLegs-TreesReborn",
+      "title": "TreesReborn",
+      "change": "updated",
+      "author": "TastyChickenLegs",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/TastyChickenLegs/TreesReborn/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/TastyChickenLegs-TreesReborn-1.2.0.png",
+      "emoji": "🌳",
+      "steps": [
+        {
+          "label": "1.1.9 → 1.2.0",
+          "bullets": [
+            "New switch to turn off Ygga tree spawning."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-ValheimVisuals",
+      "title": "ValheimVisuals",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/ValheimVisuals",
+      "icon": "https://cdn.hexium.gg/upload/1593/icon.png?18462",
+      "emoji": "✨",
+      "steps": [
+        {
+          "label": "1.4.9 → 1.4.10",
+          "bullets": [
+            "Adds macOS support (untested).",
+            "Removes GTAO, so the game's own SSAO is the only ambient occlusion again.",
+            "Near grass now casts sun shadows, and contact shadows are stronger and no longer almost gone."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "R3ddTeamRules-Warmth",
+      "title": "Warmth",
+      "change": "updated",
+      "author": "R3ddTeamRules",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/R3ddTeamRules/Warmth/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/R3ddTeamRules-Warmth-1.0.4.png",
+      "emoji": "🔥",
+      "steps": [
+        {
+          "label": "1.0.2 → 1.0.3",
+          "bullets": [
+            "Hardened for Valheim 1.0, with a fallback if the campfire template is missing.",
+            "Errors now show in the BepInEx log instead of silently stopping the mod."
+          ]
+        },
+        {
+          "label": "1.0.3 → 1.0.4",
+          "bullets": [
+            "The Staff of Embers now gives warmth.",
+            "New config file to change the warm area size, which items give warmth and the fire template."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-WeatherOverhaul",
+      "title": "WeatherOverhaul",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/WeatherOverhaul",
+      "icon": "https://cdn.hexium.gg/upload/2864/icon.png?19214",
+      "emoji": "🌧️",
+      "steps": [
+        {
+          "label": "1.0.6 → 1.1.0",
+          "bullets": [
+            "Adds an in-game settings window (F4) with search, undo and shareable presets.",
+            "New rain, wet surfaces that darken and dry, and lamplight glowing in the air.",
+            "Sun and moon light shafts fall through gaps in trees and buildings."
+          ]
+        }
+      ]
+    }
+  ],
+  "framework": [
+    {
+      "name": "ValheimModding-Jotunn",
+      "title": "Jotunn",
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
+      "label": "2.30.2 → 2.30.3",
+      "line": "Config manager support plus bug fixes for mod authors, including Valheim 1.0.30 location fixes"
+    }
+  ]
+}

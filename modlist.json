@@ -3,25 +3,21 @@
     "code": "ZKG7UK",
     "name": "Default",
     "community": "valheim",
-    "updatedAt": "2026-11-16T01:15:24.720357Z"
+    "updatedAt": "2026-11-29T15:08:55.412644Z"
   },
   "lastPatch": {
-    "file": "patchnotes/2026-11-16-0115.md",
-    "profileUpdatedAt": "2026-11-16T01:15:24.720357Z",
-    "previousProfileUpdatedAt": "2026-11-16T00:52:38.965603Z",
+    "file": "patchnotes/2026-11-29-1508.md",
+    "profileUpdatedAt": "2026-11-29T15:08:55.412644Z",
+    "previousProfileUpdatedAt": "2026-11-16T01:15:24.720357Z",
     "counts": {
-      "updated": 1
+      "updated": 13
     },
     "removed": [],
     "discord": {
-      "posted": true,
-      "messageId": "1571696471135223808",
-      "messageIds": [
-        "1571696471135223808"
-      ],
-      "postedAt": "2026-11-16T01:20:39+00:00"
+      "posted": false,
+      "messageId": null
     },
-    "cardsFile": "patchnotes/2026-11-16-0115.discord.json"
+    "cardsFile": "patchnotes/2026-11-29-1508.discord.json"
   },
   "mods": [
     {
@@ -222,31 +218,51 @@
     },
     {
       "name": "Ivvty-FarLands",
-      "version": "1.4.1",
+      "version": "1.6.0",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/Ivvty/FarLands"
+      "url": "https://valheim.hexium.gg/mods/Ivvty/FarLands",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.4.1",
+        "to": "1.6.0"
+      }
     },
     {
       "name": "Ivvty-SteadyFrame",
-      "version": "1.3.1",
+      "version": "1.3.5",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/Ivvty/SteadyFrame"
+      "url": "https://valheim.hexium.gg/mods/Ivvty/SteadyFrame",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.3.1",
+        "to": "1.3.5"
+      }
     },
     {
       "name": "Ivvty-ValheimVisuals",
-      "version": "1.4.9",
+      "version": "1.4.10",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/Ivvty/ValheimVisuals"
+      "url": "https://valheim.hexium.gg/mods/Ivvty/ValheimVisuals",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.4.9",
+        "to": "1.4.10"
+      }
     },
     {
       "name": "Ivvty-WeatherOverhaul",
-      "version": "1.0.6",
+      "version": "1.1.0",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/Ivvty/WeatherOverhaul"
+      "url": "https://valheim.hexium.gg/mods/Ivvty/WeatherOverhaul",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.0.6",
+        "to": "1.1.0"
+      }
     },
     {
       "name": "JereKuusela-Ore_Support",
@@ -257,10 +273,15 @@
     },
     {
       "name": "JereKuusela-Server_devcommands",
-      "version": "1.116.0",
+      "version": "1.117.0",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/"
+      "url": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.116.0",
+        "to": "1.117.0"
+      }
     },
     {
       "name": "lunarbin-Expanded_Boat_Minimap",
@@ -271,10 +292,15 @@
     },
     {
       "name": "MagicMike-MyDirtyHoe",
-      "version": "2.3.8",
+      "version": "2.4.7",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe"
+      "url": "https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe",
+      "lastPatch": {
+        "change": "updated",
+        "from": "2.3.8",
+        "to": "2.4.7"
+      }
     },
     {
       "name": "MathiasDecrock-PlanBuild",
@@ -341,17 +367,27 @@
     },
     {
       "name": "OdinPlus-OdinsFoodBarrels",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/"
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.4.1",
+        "to": "1.4.2"
+      }
     },
     {
       "name": "OdinPlus-TeleportCarts",
-      "version": "0.2.4",
+      "version": "0.2.7",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/"
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "0.2.4",
+        "to": "0.2.7"
+      }
     },
     {
       "name": "plumga-Clutter",
@@ -362,10 +398,15 @@
     },
     {
       "name": "potto007-OttoFuel",
-      "version": "1.7.3",
+      "version": "1.7.4",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/potto007/OttoFuel/"
+      "url": "https://thunderstore.io/c/valheim/p/potto007/OttoFuel/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.7.3",
+        "to": "1.7.4"
+      }
     },
     {
       "name": "Qua8ion-LetMeTameYouServerFix",
@@ -393,12 +434,7 @@
       "version": "1.1.1",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/Quandru/QuanDupeLightsources",
-      "lastPatch": {
-        "change": "updated",
-        "from": "1.1.0",
-        "to": "1.1.1"
-      }
+      "url": "https://valheim.hexium.gg/mods/Quandru/QuanDupeLightsources"
     },
     {
       "name": "Quandru-QuanPieces",
@@ -409,10 +445,15 @@
     },
     {
       "name": "R3ddTeamRules-Warmth",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/R3ddTeamRules/Warmth/"
+      "url": "https://thunderstore.io/c/valheim/p/R3ddTeamRules/Warmth/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.0.2",
+        "to": "1.0.4"
+      }
     },
     {
       "name": "Ross-RossItemDrawers",
@@ -493,17 +534,27 @@
     },
     {
       "name": "TastyChickenLegs-TreesReborn",
-      "version": "1.1.9",
+      "version": "1.2.0",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/TastyChickenLegs/TreesReborn/"
+      "url": "https://thunderstore.io/c/valheim/p/TastyChickenLegs/TreesReborn/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.1.9",
+        "to": "1.2.0"
+      }
     },
     {
       "name": "ValheimModding-Jotunn",
-      "version": "2.30.2",
+      "version": "2.30.3",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/"
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "2.30.2",
+        "to": "2.30.3"
+      }
     },
     {
       "name": "ValheimModding-JsonDotNET",
@@ -535,10 +586,15 @@
     },
     {
       "name": "Vapok-ShieldMeBruh",
-      "version": "2.1.5",
+      "version": "2.1.7",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/"
+      "url": "https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/",
+      "lastPatch": {
+        "change": "updated",
+        "from": "2.1.5",
+        "to": "2.1.7"
+      }
     },
     {
       "name": "Vismeneer-MoreMissingPieces",
