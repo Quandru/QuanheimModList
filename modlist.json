@@ -14,8 +14,13 @@
     },
     "removed": [],
     "discord": {
-      "posted": false,
-      "messageId": null
+      "posted": true,
+      "messageId": "1578849926241190021",
+      "messageIds": [
+        "1578849926241190021",
+        "1578849932989956149"
+      ],
+      "postedAt": "2026-12-05T19:05:58+00:00"
     },
     "cardsFile": "patchnotes/2026-12-05-1902.discord.json"
   },
