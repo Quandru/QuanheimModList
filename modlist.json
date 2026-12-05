@@ -3,26 +3,21 @@
     "code": "ZKG7UK",
     "name": "Default",
     "community": "valheim",
-    "updatedAt": "2026-11-29T15:08:55.412644Z"
+    "updatedAt": "2026-12-05T19:02:16.185758Z"
   },
   "lastPatch": {
-    "file": "patchnotes/2026-11-29-1508.md",
-    "profileUpdatedAt": "2026-11-29T15:08:55.412644Z",
-    "previousProfileUpdatedAt": "2026-11-16T01:15:24.720357Z",
+    "file": "patchnotes/2026-12-05-1902.md",
+    "profileUpdatedAt": "2026-12-05T19:02:16.185758Z",
+    "previousProfileUpdatedAt": "2026-11-29T15:08:55.412644Z",
     "counts": {
-      "updated": 13
+      "updated": 8
     },
     "removed": [],
     "discord": {
-      "posted": true,
-      "messageId": "1576616635345666249",
-      "messageIds": [
-        "1576616635345666249",
-        "1576616641981059162"
-      ],
-      "postedAt": "2026-11-29T15:11:42+00:00"
+      "posted": false,
+      "messageId": null
     },
-    "cardsFile": "patchnotes/2026-11-29-1508.discord.json"
+    "cardsFile": "patchnotes/2026-12-05-1902.discord.json"
   },
   "mods": [
     {
@@ -223,50 +218,50 @@
     },
     {
       "name": "Ivvty-FarLands",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "enabled": true,
       "source": "hexium",
       "url": "https://valheim.hexium.gg/mods/Ivvty/FarLands",
       "lastPatch": {
         "change": "updated",
-        "from": "1.4.1",
-        "to": "1.6.0"
+        "from": "1.6.0",
+        "to": "1.6.1"
       }
     },
     {
       "name": "Ivvty-SteadyFrame",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "enabled": true,
       "source": "hexium",
       "url": "https://valheim.hexium.gg/mods/Ivvty/SteadyFrame",
       "lastPatch": {
         "change": "updated",
-        "from": "1.3.1",
-        "to": "1.3.5"
+        "from": "1.3.5",
+        "to": "1.3.6"
       }
     },
     {
       "name": "Ivvty-ValheimVisuals",
-      "version": "1.4.10",
+      "version": "1.5.0",
       "enabled": true,
       "source": "hexium",
       "url": "https://valheim.hexium.gg/mods/Ivvty/ValheimVisuals",
       "lastPatch": {
         "change": "updated",
-        "from": "1.4.9",
-        "to": "1.4.10"
+        "from": "1.4.10",
+        "to": "1.5.0"
       }
     },
     {
       "name": "Ivvty-WeatherOverhaul",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "enabled": true,
       "source": "hexium",
       "url": "https://valheim.hexium.gg/mods/Ivvty/WeatherOverhaul",
       "lastPatch": {
         "change": "updated",
-        "from": "1.0.6",
-        "to": "1.1.0"
+        "from": "1.1.0",
+        "to": "1.2.0"
       }
     },
     {
@@ -278,14 +273,14 @@
     },
     {
       "name": "JereKuusela-Server_devcommands",
-      "version": "1.117.0",
+      "version": "1.119.0",
       "enabled": true,
       "source": "thunderstore",
       "url": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/",
       "lastPatch": {
         "change": "updated",
-        "from": "1.116.0",
-        "to": "1.117.0"
+        "from": "1.117.0",
+        "to": "1.119.0"
       }
     },
     {
@@ -300,12 +295,7 @@
       "version": "2.4.7",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe",
-      "lastPatch": {
-        "change": "updated",
-        "from": "2.3.8",
-        "to": "2.4.7"
-      }
+      "url": "https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe"
     },
     {
       "name": "MathiasDecrock-PlanBuild",
@@ -358,10 +348,15 @@
     },
     {
       "name": "OdinPlus-OdinArchitect",
-      "version": "1.9.5",
+      "version": "1.9.6",
       "enabled": true,
       "source": "hexium",
-      "url": "https://valheim.hexium.gg/mods/OdinPlus/OdinArchitect"
+      "url": "https://valheim.hexium.gg/mods/OdinPlus/OdinArchitect",
+      "lastPatch": {
+        "change": "updated",
+        "from": "1.9.5",
+        "to": "1.9.6"
+      }
     },
     {
       "name": "OdinPlus-OdinBanners",
@@ -375,23 +370,18 @@
       "version": "1.4.2",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/",
-      "lastPatch": {
-        "change": "updated",
-        "from": "1.4.1",
-        "to": "1.4.2"
-      }
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/"
     },
     {
       "name": "OdinPlus-TeleportCarts",
-      "version": "0.2.7",
+      "version": "0.3.0",
       "enabled": true,
       "source": "thunderstore",
       "url": "https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/",
       "lastPatch": {
         "change": "updated",
-        "from": "0.2.4",
-        "to": "0.2.7"
+        "from": "0.2.7",
+        "to": "0.3.0"
       }
     },
     {
@@ -406,12 +396,7 @@
       "version": "1.7.4",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/potto007/OttoFuel/",
-      "lastPatch": {
-        "change": "updated",
-        "from": "1.7.3",
-        "to": "1.7.4"
-      }
+      "url": "https://thunderstore.io/c/valheim/p/potto007/OttoFuel/"
     },
     {
       "name": "Qua8ion-LetMeTameYouServerFix",
@@ -453,12 +438,7 @@
       "version": "1.0.4",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/R3ddTeamRules/Warmth/",
-      "lastPatch": {
-        "change": "updated",
-        "from": "1.0.2",
-        "to": "1.0.4"
-      }
+      "url": "https://thunderstore.io/c/valheim/p/R3ddTeamRules/Warmth/"
     },
     {
       "name": "Ross-RossItemDrawers",
@@ -542,24 +522,14 @@
       "version": "1.2.0",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/TastyChickenLegs/TreesReborn/",
-      "lastPatch": {
-        "change": "updated",
-        "from": "1.1.9",
-        "to": "1.2.0"
-      }
+      "url": "https://thunderstore.io/c/valheim/p/TastyChickenLegs/TreesReborn/"
     },
     {
       "name": "ValheimModding-Jotunn",
       "version": "2.30.3",
       "enabled": true,
       "source": "thunderstore",
-      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/",
-      "lastPatch": {
-        "change": "updated",
-        "from": "2.30.2",
-        "to": "2.30.3"
-      }
+      "url": "https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/"
     },
     {
       "name": "ValheimModding-JsonDotNET",
@@ -591,14 +561,14 @@
     },
     {
       "name": "Vapok-ShieldMeBruh",
-      "version": "2.1.7",
+      "version": "2.1.10",
       "enabled": true,
       "source": "thunderstore",
       "url": "https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/",
       "lastPatch": {
         "change": "updated",
-        "from": "2.1.5",
-        "to": "2.1.7"
+        "from": "2.1.7",
+        "to": "2.1.10"
       }
     },
     {

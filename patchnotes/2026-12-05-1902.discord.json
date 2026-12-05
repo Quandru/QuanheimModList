@@ -1,0 +1,178 @@
+{
+  "patchFile": "patchnotes/2026-12-05-1902.md",
+  "profileUpdatedAt": "2026-12-05T19:02:16.185758Z",
+  "totalMods": 76,
+  "counts": {
+    "new": 0,
+    "removed": 0,
+    "updated": 8
+  },
+  "summary": [
+    "🌦️ **WeatherOverhaul** makes biomes look less alike, with biome-tinted fog and several cloud and storm fixes.",
+    "🛡️ **ShieldMeBruh** no longer loses your marked shield when you sort, move items or upgrade it.",
+    "🛒 **TeleportCarts** now brings carts pulled by your mount or an ally along when you teleport.",
+    "⚙️ **ValheimVisuals** adds an in-game settings window on F4, and several Ivvty mods update their settings window."
+  ],
+  "cards": [
+    {
+      "name": "Ivvty-FarLands",
+      "title": "FarLands",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/FarLands",
+      "icon": "https://cdn.hexium.gg/upload/2797/icon.png?19486",
+      "emoji": "🏔️",
+      "steps": [
+        {
+          "label": "1.6.0 → 1.6.1",
+          "bullets": [
+            "Far rocks no longer shine at night or show pale caps in the rain.",
+            "The settings window is back in Configuration Manager, and slider values can be typed in exactly."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OdinPlus-OdinArchitect",
+      "title": "OdinArchitect",
+      "change": "updated",
+      "author": "OdinPlus",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/OdinPlus/OdinArchitect",
+      "icon": "https://cdn.hexium.gg/upload/159/icon.png?19892",
+      "emoji": "🏗️",
+      "steps": [
+        {
+          "label": "1.9.5 → 1.9.6",
+          "bullets": [
+            "Adds a new 1m darkwood beam piece."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "JereKuusela-Server_devcommands",
+      "title": "Server devcommands",
+      "change": "updated",
+      "author": "JereKuusela",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/JereKuusela-Server_devcommands-1.119.0.png",
+      "emoji": "🛠️",
+      "steps": [
+        {
+          "label": "1.117.0 → 1.119.0",
+          "bullets": [
+            "Fixes location and vegetation ID sync issues."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vapok-ShieldMeBruh",
+      "title": "ShieldMeBruh",
+      "change": "updated",
+      "author": "Vapok",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/Vapok-ShieldMeBruh-2.1.10.png",
+      "emoji": "🛡️",
+      "steps": [
+        {
+          "label": "2.1.7 → 2.1.10",
+          "bullets": [
+            "Moving items in chests no longer clears your marked shield.",
+            "The mark survives inventory sorting, slot swaps and tombstone pickups.",
+            "Upgrading a marked shield or excluded one-handed weapon keeps its mark."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-SteadyFrame",
+      "title": "SteadyFrame",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/SteadyFrame",
+      "icon": "https://cdn.hexium.gg/upload/1811/icon.png?19485",
+      "emoji": "🎞️",
+      "steps": [
+        {
+          "label": "1.3.5 → 1.3.6",
+          "bullets": [
+            "The settings window is back in Configuration Manager, and the Mod settings menu button is gone.",
+            "Slider values can be typed in exactly, and a dragged slider stays readable."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OdinPlus-TeleportCarts",
+      "title": "TeleportCarts",
+      "change": "updated",
+      "author": "OdinPlus",
+      "source": "Thunderstore",
+      "url": "https://thunderstore.io/c/valheim/p/OdinPlus/TeleportCarts/",
+      "icon": "https://ccdn.thunderstore.io/live/repository/icons/OdinPlus-TeleportCarts-0.3.0.png",
+      "emoji": "🛒",
+      "steps": [
+        {
+          "label": "0.2.7 → 0.3.0",
+          "bullets": [
+            "Carts pulled by your mount or an ally now teleport with you and are hitched again on arrival (can be turned off).",
+            "The shortcut no longer takes a cart someone else is pulling or using."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-ValheimVisuals",
+      "title": "ValheimVisuals",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/ValheimVisuals",
+      "icon": "https://cdn.hexium.gg/upload/1593/icon.png?19487",
+      "emoji": "🎨",
+      "steps": [
+        {
+          "label": "1.4.10 → 1.5.0",
+          "bullets": [
+            "New in-game settings window on F4 with tabs, a colour wheel, search, undo, defaults and shareable presets."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivvty-WeatherOverhaul",
+      "title": "WeatherOverhaul",
+      "change": "updated",
+      "author": "Ivvty",
+      "source": "Hexium",
+      "url": "https://valheim.hexium.gg/mods/Ivvty/WeatherOverhaul",
+      "icon": "https://cdn.hexium.gg/upload/2864/icon.png?19484",
+      "emoji": "🌦️",
+      "steps": [
+        {
+          "label": "1.1.0 → 1.1.1",
+          "bullets": [
+            "VR: arrows fly where the bow's aiming line shows again.",
+            "VR: sky brightness and colour are measured as on a flat screen."
+          ]
+        },
+        {
+          "label": "1.1.1 → 1.2.0",
+          "bullets": [
+            "Biomes look less alike: fog and haze now take on each biome's own colours (configurable with Air.VanillaFogColour).",
+            "Fixed a second deck showing through storm clouds, grain on storm clouds, and cloud shadows and sun tracks on water.",
+            "Cloudy weathers from other mods no longer come out nearly clear.",
+            "The settings window is back in Configuration Manager, and slider values can be typed in exactly."
+          ]
+        }
+      ]
+    }
+  ],
+  "framework": []
+}
